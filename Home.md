@@ -1,0 +1,2 @@
+<div style="width: 160px !important; line-height: 11px !important; font-family: arial; font-size: 11px; background: #ffffff;"><a href="http://wlabbet.com" target="_new" title="wlabbet.com"><img src="http://www.wlabbet.com/bloggers/exklusive-bloger-wlabbet.jpg" alt="sökmotoroptimering och SEO experter" width="154" height="60"></a>
+Sökmotoroptimering och SEO Experter. Besök <a href="http://wlabbet.com" target="_new" style="text-decoration: none !important" title="wlabbet.com">wlabbet.com</a></div>
